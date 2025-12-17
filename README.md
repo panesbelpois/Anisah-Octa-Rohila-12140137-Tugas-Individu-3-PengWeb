@@ -90,14 +90,4 @@ Lihat `backend/app.py` untuk endpoint yang tersedia. Contoh endpoint yang umum d
 
 ---
 
-## Kontribusi
-Proyek ini dibuat sebagai tugas individu; untuk perbaikan atau saran, silakan hubungi penulis.
-
----
-
-## Lisensi
-Gunakan sesuai kebutuhan akademik atau edukasi. Tidak ada lisensi khusus ditetapkan.
-
----
-
 > Dibuat oleh **Anisah Octa Rohila** — NIM: 123140137 — Kelas: Pengembangan Aplikasi Web RA
